@@ -191,6 +191,15 @@ a { color: var(--nmu-green); }
 .officer-details p  { color: #fff; margin: 4px 0; }
 .officer-details ul { margin: 4px 0 0 18px; }
 
+/* Linked button inside the hover panel */
+.officer-link {
+  align-self: center;
+  margin-top: 14px;
+  padding: 8px 22px;
+  font-size: 0.95rem;
+}
+.officer-link:hover { background: var(--white); }
+
 .officer:hover .officer-details,
 .officer:focus-within .officer-details,
 .officer.show-details .officer-details {
